@@ -1,4 +1,4 @@
-# Dança Gangnam Style
+# Projeto Dança 3D
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
