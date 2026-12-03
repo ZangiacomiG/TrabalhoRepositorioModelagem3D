@@ -1,13 +1,17 @@
 # Instruções de utilização
 
-Caso seu grupo desenvolva uma solução, vocês deverão apresentar nesta seção, todo o detalhamento para utilização/execução da mesma.
+## Arquivo do Projeto
 
-## Instalação do Site
+O arquivo `Mario.blend` contém o projeto editável da animação 3D do personagem Mario dançando.
 
-O site em HTML/CSS/JS é um projeto estático, logo pode ser utilizado tanto em servidores...
+Para visualizar ou editar o projeto, é necessário utilizar o **Blender**.
+
+1. Baixe o arquivo `Mario.blend`.
+2. Abra o Blender.
+3. Acesse **Arquivo → Abrir** e selecione o arquivo.
+4. Utilize a linha do tempo para reproduzir a animação.
 
 ## Histórico de versões
 
-### [0.1.0] - DD/MM/AA
-#### Adicionado
-- Adicionado ...
+### 1.0.0
+- Adicionado o modelo 3D do Mario com a animação de dança.
