@@ -26,7 +26,7 @@ Demonstrar a utilização de técnicas de captura de movimentos para transferir 
 ## Integrantes
 
 - Giovanna Zangiacomi (ZangiacomiG - giovannazangiacomi2007@gmail.com)
-- Brenda Azevedo Batagini (BrendaAzB - E-mail GitHub)
+- Brenda Azevedo Batagini (BrendaAzB - brendaazevedobatagini@gmail.com)
 
 
 ## Professor
